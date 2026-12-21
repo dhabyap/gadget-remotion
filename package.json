@@ -1,0 +1,29 @@
+{
+  "name": "gadgetwarrior-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "render:intro": "remotion render Intro out/intro.mp4",
+    "render:outro": "remotion render Outro out/outro.mp4",
+    "render:lowerthird": "remotion render LowerThird out/lowerthird.mov --codec=prores --prores-profile=4444 --pixel-format=yuva444p10le --image-format=png",
+    "render:short": "remotion render ShortSpek out/short.mp4",
+    "render:thumbnail": "remotion still Thumbnail out/thumbnail.png",
+    "typecheck": "tsc --noEmit",
+    "render:opening": "remotion render Opening3D out/opening.mp4 --gl=angle"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.0.0",
+    "@remotion/cli": "^4.0.551",
+    "@remotion/three": "4.0.545",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "remotion": "4.0.545",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/three": "^0.180.0",
+    "typescript": "^5.9.0"
+  }
+}
